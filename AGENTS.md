@@ -33,7 +33,6 @@ Turn the request into **new** change files. Do nothing else.
 - Never put a host, URL, email, token or query string in a change file. The runner adds host and auth.
 - You cannot read Jira from here. Use only what the ticket states and the IDs in `docs/jira-fields.md`.
   If a needed ID or value is missing or ambiguous, ask on the ticket instead of guessing.
-- Only projects listed in `jira-sf.config.json` (`allowedProjects`) may be changed.
 
 ## Confluence page tickets
 
