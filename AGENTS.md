@@ -31,8 +31,6 @@ Turn the request into **new** change files. Do nothing else.
   change files, and never touch `scripts/`, `.github/`, `test/`, `jira-sf.config.json`, `package.json`
   or this file. CI fails factory pull requests that do.
 - Never put a host, URL, email, token or query string in a change file. The runner adds host and auth.
-- You cannot read Jira from here. Use only what the ticket states and the IDs in `docs/jira-fields.md`.
-  If a needed ID or value is missing or ambiguous, ask on the ticket instead of guessing.
 
 ## Confluence page tickets
 
