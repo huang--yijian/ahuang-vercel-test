@@ -1,0 +1,6 @@
+{
+  "description": "Set the story point estimate on KAN-25 to 20 as requested in KAN-26.",
+  "method": "PUT",
+  "path": "/rest/api/3/issue/KAN-25",
+  "body": { "fields": { "customfield_10016": 20 } }
+}
