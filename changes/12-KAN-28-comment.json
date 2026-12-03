@@ -1,0 +1,22 @@
+{
+  "description": "Comment on the request ticket KAN-28 summarizing that this PR sets the story point estimate on KAN-27 to 10.",
+  "method": "POST",
+  "path": "/rest/api/3/issue/KAN-28/comment",
+  "body": {
+    "body": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "This PR sets the story point estimate on KAN-27 to 10."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
