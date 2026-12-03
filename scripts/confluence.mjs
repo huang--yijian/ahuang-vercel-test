@@ -118,7 +118,12 @@ async function main([command, ...args]) {
   const config = await loadConfig();
 
   if (command === "validate") {
-    const ids = (await readdir(PAGES_DIR)).filter((n) => n.endsWith(".json")).map((n) => n.slice(0, -5));
+    // No confluence/pages folder yet just means nothing has been mirrored, not a failure.
+    const names = await readdir(PAGES_DIR).catch((err) => {
+      if (err.code === "ENOENT") return [];
+      throw err;
+    });
+    const ids = names.filter((n) => n.endsWith(".json")).map((n) => n.slice(0, -5));
     let bad = 0;
     for (const id of ids.sort()) {
       let errors;
